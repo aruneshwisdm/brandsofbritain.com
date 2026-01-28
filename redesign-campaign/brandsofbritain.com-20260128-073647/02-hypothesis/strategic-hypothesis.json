@@ -1,0 +1,178 @@
+{
+  "version": "1.0",
+  "created_at": "2026-01-28T08:35:00Z",
+  "target_url": "https://www.brandsofbritain.com/",
+  "company": "Brands of Britain, LLC",
+
+  "hypothesis": {
+    "statement": "We believe UK brand owners and US retail buyers visiting brandsofbritain.com are trying to evaluate a trusted US market entry partner but are frustrated by broken imagery, lack of audience-specific paths, missing proof points, and dead-end service pages that fail to inspire confidence or guide them toward partnership.",
+    "audience_primary": "UK brand owners seeking US market entry",
+    "audience_secondary": "US retail buyers seeking premium British products",
+    "job_to_be_done": "Evaluate credibility and initiate partnership discussion with a trusted US market entry partner",
+    "key_frictions": [
+      "Broken hero imagery undermines premium positioning immediately",
+      "No differentiated paths for brands vs. retailers creates confusion",
+      "Missing case studies and testimonials prevent ROI evaluation",
+      "Services page dead-end loses qualified prospects",
+      "Generic CTAs fail to motivate action"
+    ]
+  },
+
+  "design_principles": [
+    {
+      "id": "DP-01",
+      "principle": "Heritage-Forward Premium",
+      "description": "Lead with British heritage visual identity (burgundy, navy, gold accents) while maintaining clean, sophisticated B2B professionalism",
+      "rationale": "The current black/white palette misses the emotional connection to British authenticity that differentiates their portfolio"
+    },
+    {
+      "id": "DP-02",
+      "principle": "Audience-First Navigation",
+      "description": "Create distinct entry points and journeys for UK brands and US retailers from the first scroll",
+      "rationale": "Two distinct B2B audiences have different needs: brands seek distribution partner, retailers seek product sourcing"
+    },
+    {
+      "id": "DP-03",
+      "principle": "Proof at Every Turn",
+      "description": "Embed social proof (brand logos, years of experience, success metrics) throughout, not just on dedicated pages",
+      "rationale": "B2B buyers require evidence of credibility before engaging - the current site offers none"
+    },
+    {
+      "id": "DP-04",
+      "principle": "Clear Conversion Corridors",
+      "description": "Every page must have an obvious next step toward partnership inquiry",
+      "rationale": "Services page dead-end and generic CTAs currently lose qualified traffic"
+    },
+    {
+      "id": "DP-05",
+      "principle": "Technical Excellence",
+      "description": "Modern stack (Next.js/Vercel) with proper image loading, accessibility, and Core Web Vitals",
+      "rationale": "Squarespace limitations prevent proper optimization; modern platform enables performance and accessibility targets"
+    }
+  ],
+
+  "value_proposition_redesign": {
+    "current": "Bringing the best of Britain to America since 2000",
+    "proposed": "Your trusted US market entry partner for premium British brands - 24 years of exclusive distribution, proven retail relationships, end-to-end go-to-market execution",
+    "supporting_claims": [
+      "24 years of US market expertise",
+      "Exclusive importer for Yorkshire Tea, Taylors of Harrogate",
+      "Full-service: sales, marketing, logistics, warehousing",
+      "Dual-coast distribution infrastructure",
+      "Premium retail channel access nationwide"
+    ]
+  },
+
+  "audience_journeys": {
+    "uk_brand_owner": {
+      "entry_point": "For Brands - hero CTA",
+      "journey": ["Homepage", "For Brands Landing", "Our Approach", "Brand Success Stories", "Partner With Us Form"],
+      "key_questions": [
+        "Can they actually get my products into US retailers?",
+        "What's their track record with brands like mine?",
+        "What will the partnership actually involve?",
+        "How long does US market entry take?"
+      ],
+      "cta_progression": ["Explore Our Approach", "See Brand Success Stories", "Discuss Your Brand"]
+    },
+    "us_retail_buyer": {
+      "entry_point": "For Retailers - hero CTA",
+      "journey": ["Homepage", "For Retailers Landing", "Brand Portfolio", "Request Product Catalog", "Contact Wholesale"],
+      "key_questions": [
+        "What premium British products can I source?",
+        "Are these products already in my competitors' stores?",
+        "What are the minimum order requirements?",
+        "How quickly can you ship?"
+      ],
+      "cta_progression": ["Browse Our Brands", "Request Product Catalog", "Contact Wholesale Team"]
+    }
+  },
+
+  "key_differentiators": [
+    {
+      "differentiator": "24 Years of Exclusive Relationships",
+      "current_visibility": "Mentioned but not emphasized",
+      "proposed_visibility": "Hero messaging, dedicated timeline/history section, trust badges"
+    },
+    {
+      "differentiator": "Full-Service Model",
+      "current_visibility": "Listed on services page without impact",
+      "proposed_visibility": "Visual process diagram, clear scope of what's included, comparison to DIY approach"
+    },
+    {
+      "differentiator": "Premium Brand Portfolio",
+      "current_visibility": "Basic listing with broken images",
+      "proposed_visibility": "Hero brand showcase carousel, rich brand detail pages with product imagery"
+    },
+    {
+      "differentiator": "Family-Owned Partnership Focus",
+      "current_visibility": "Not visible",
+      "proposed_visibility": "About page story, personal touch in communications, long-term relationship emphasis"
+    }
+  ],
+
+  "content_gaps_to_fill": [
+    {
+      "gap": "Case Studies",
+      "priority": "Critical",
+      "description": "Success stories with specific brands, metrics, timeline to US market entry"
+    },
+    {
+      "gap": "Client Testimonials",
+      "priority": "Critical",
+      "description": "Quotes from brand owners and retail buyers"
+    },
+    {
+      "gap": "Process Visualization",
+      "priority": "High",
+      "description": "Step-by-step what working with Brands of Britain looks like"
+    },
+    {
+      "gap": "Team/Leadership",
+      "priority": "High",
+      "description": "Build personal connection with founders/team"
+    },
+    {
+      "gap": "Product Catalog",
+      "priority": "High",
+      "description": "Retailers need to see actual products, not just brand logos"
+    },
+    {
+      "gap": "FAQ Section",
+      "priority": "Medium",
+      "description": "Common questions for both brands and retailers"
+    }
+  ],
+
+  "competitive_positioning": {
+    "current_score": 3.4,
+    "competitor_average": 2.85,
+    "target_score": 4.5,
+    "positioning_statement": "While competitors BWI Imports and LBB Imports maintain dated, template-style websites from the early 2010s, Brands of Britain will project modern professionalism with a clean, heritage-inspired design that immediately signals premium quality and operational excellence."
+  },
+
+  "success_metrics": {
+    "design_quality": {"from": 58, "to": 85},
+    "ux_flow": {"from": 53, "to": 80},
+    "performance": {"from": 59, "to": 80},
+    "accessibility": {"from": 68, "to": 90},
+    "responsive": {"from": 72, "to": 90},
+    "overall": {"from": 62, "to": 85}
+  },
+
+  "technical_approach": {
+    "platform": "Next.js 14 with App Router",
+    "hosting": "Vercel",
+    "styling": "Tailwind CSS",
+    "fonts": "Plus Jakarta Sans (self-hosted)",
+    "images": "Next/Image with WebP/AVIF optimization",
+    "analytics": "Deferred Google Analytics",
+    "forms": "React Hook Form with Zod validation",
+    "performance_targets": {
+      "LCP": "<2.5s",
+      "FID": "<100ms",
+      "CLS": "<0.1",
+      "lighthouse_performance": ">90"
+    }
+  }
+}

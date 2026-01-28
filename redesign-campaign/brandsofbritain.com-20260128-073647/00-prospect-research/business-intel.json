@@ -1,0 +1,338 @@
+{
+  "company": {
+    "name": "Brands of Britain, LLC",
+    "url": "https://www.brandsofbritain.com",
+    "ecommerce_url": "https://www.britishbrands.com",
+    "industry": "Food and Beverage Distribution / Import-Export",
+    "sub_industry": "British Food & Beverage Import to USA",
+    "product_description": "Exclusive US distribution and brand representation for premium British food and beverage brands. Full-service importer handling sales, marketing, and logistics for UK brands entering the American market.",
+    "positioning": "premium",
+    "stage": "mature",
+    "employee_count_estimate": 11-50,
+    "employee_count_source": "LinkedIn",
+    "price_point": "Premium mid-market ($4.79 - $19.95 retail, with bulk options to $50+)",
+    "founded": 2000,
+    "incorporation_date": "2001-03-19",
+    "legal_entity_type": "Limited Liability Company (LLC)",
+    "headquarters": {
+      "address": "2410 Camino Ramon, Suite 265",
+      "city": "San Ramon",
+      "state": "California",
+      "zip": "94583",
+      "country": "United States"
+    },
+    "contact": {
+      "phone": "+1 (925) 806-9400",
+      "toll_free": "+1 (800) 646-6974",
+      "email": "info@brandsofbritain.com"
+    },
+    "leadership": [
+      {
+        "name": "Diana Rajeski",
+        "title": "Vice President",
+        "role": "Manager (LLC)",
+        "location": "San Ramon, CA"
+      },
+      {
+        "name": "Mark Rajeski",
+        "title": "Business Development Manager",
+        "role": "Manager (LLC)",
+        "location": "San Ramon, CA"
+      }
+    ],
+    "ownership": "Family-owned, Privately Held"
+  },
+  "business_model": {
+    "type": "B2B Distribution + D2C E-commerce",
+    "primary_revenue": "Wholesale distribution to retailers and foodservice",
+    "secondary_revenue": "Direct-to-consumer e-commerce via britishbrands.com",
+    "value_proposition": "End-to-end US market entry solution for British food & beverage brands - handling import logistics, warehousing, sales representation, marketing, and distribution across all retail channels",
+    "distribution_channels": [
+      "Specialty retailers",
+      "Grocery chains",
+      "Mass merchants",
+      "Wholesale clubs",
+      "Upscale hotels",
+      "Fine dining restaurants",
+      "Foodservice distributors",
+      "E-commerce (Amazon, Target, Walmart, DTC)"
+    ],
+    "services": {
+      "sales": {
+        "description": "Established relationships with retail buyers across all channels",
+        "channels": ["Off-premise retail", "On-premise foodservice", "E-commerce platforms"]
+      },
+      "marketing": {
+        "description": "360-degree marketing including traditional and digital",
+        "tactics": ["In-store demos", "Trade promotions", "PR", "Trade shows", "SEO", "Paid social", "Paid search", "Email marketing", "Influencer partnerships"]
+      },
+      "operations": {
+        "description": "Full supply chain management from UK to US consumer",
+        "capabilities": ["Ocean freight coordination", "Dual-coast warehousing (East & West)", "Inventory management", "Customer delivery coordination"]
+      }
+    },
+    "partnership_model": "Exclusive long-term representation agreements with limited portfolio of premier brands"
+  },
+  "brand_portfolio": {
+    "current_brands": [
+      {
+        "name": "Taylors of Harrogate",
+        "category": "Tea & Coffee",
+        "established": 1886,
+        "relationship": "Exclusive US Importer"
+      },
+      {
+        "name": "Yorkshire Tea",
+        "category": "Tea",
+        "notes": "Part of Bettys & Taylors Group, UK's best-selling tea brand (2019)",
+        "relationship": "Exclusive US Importer"
+      },
+      {
+        "name": "Tiptree",
+        "category": "Preserves, Jams, Marmalades, Curds",
+        "relationship": "US Distributor"
+      },
+      {
+        "name": "Burton's Biscuit Co",
+        "category": "Biscuits/Cookies",
+        "relationship": "US Importer"
+      },
+      {
+        "name": "Tunnock's",
+        "category": "Confectionery (Caramel Wafers, Teacakes)",
+        "relationship": "US Distributor"
+      },
+      {
+        "name": "Citrus House",
+        "category": "Beverages/Juice",
+        "relationship": "US Distributor"
+      }
+    ],
+    "former_brands": [
+      {
+        "name": "Fever-Tree",
+        "category": "Premium Mixers",
+        "status": "Partnership ended January 2025",
+        "reason": "Fever-Tree entered strategic partnership with Molson Coors for US distribution"
+      }
+    ],
+    "brand_selection_criteria": ["Innovation", "Quality ingredients", "Market compatibility", "Heritage", "Premium positioning"],
+    "portfolio_strategy": "Limited portfolio approach to enable focused attention and maximize growth for each brand"
+  },
+  "audience": {
+    "primary_segments": [
+      {
+        "type": "B2B",
+        "segment": "Retail Buyers",
+        "description": "Category managers and buyers at specialty food stores, grocery chains, and mass retailers seeking premium British products"
+      },
+      {
+        "type": "B2B",
+        "segment": "Foodservice/Hospitality",
+        "description": "Purchasing managers at upscale hotels, fine dining restaurants, and catering services"
+      },
+      {
+        "type": "B2B",
+        "segment": "International Brand Owners",
+        "description": "UK-based food & beverage manufacturers seeking US market entry"
+      },
+      {
+        "type": "B2C",
+        "segment": "British Expats",
+        "description": "UK nationals living in the US seeking familiar hometown brands"
+      },
+      {
+        "type": "B2C",
+        "segment": "Anglophiles",
+        "description": "American consumers interested in authentic British food culture"
+      },
+      {
+        "type": "B2C",
+        "segment": "Premium Tea Enthusiasts",
+        "description": "Consumers seeking high-quality specialty tea products"
+      }
+    ],
+    "inferred_from": [
+      "Website messaging focused on B2B partnerships",
+      "Distribution channel emphasis on retail and foodservice",
+      "Premium brand positioning and pricing",
+      "Customer reviews mentioning hometown (Harrogate) brand searches",
+      "Trade show participation (Specialty Food Association)"
+    ],
+    "jobs_to_be_done": [
+      "B2B: Source reliable premium British products for retail assortment",
+      "B2B: Find turnkey US market entry solution for British brand",
+      "B2C: Purchase authentic British tea and food products not available locally",
+      "B2C: Reconnect with familiar UK brands from home"
+    ],
+    "pain_points": [
+      "B2B: Difficulty finding reliable importers with established retail relationships",
+      "B2B: Complexity of US market entry (logistics, compliance, distribution)",
+      "B2C: Limited availability of authentic British products in US stores",
+      "B2C: High shipping costs for imported goods"
+    ],
+    "geographic_focus": "United States (national distribution)"
+  },
+  "competitive_landscape": {
+    "direct_competitors": [
+      {
+        "name": "Great Scot International Inc.",
+        "location": "Charlotte, NC",
+        "focus": "Scottish foods, beverages, and candies wholesale"
+      },
+      {
+        "name": "UK Imports, Inc.",
+        "focus": "Imported food products from UK and Europe"
+      },
+      {
+        "name": "British Food Supplies",
+        "url": "britishfoodsupplies.com",
+        "focus": "D2C British groceries"
+      },
+      {
+        "name": "British Essentials",
+        "url": "us.britishessentials.com",
+        "focus": "D2C British supermarket"
+      },
+      {
+        "name": "British Corner Shop",
+        "url": "britishcornershop.co.uk",
+        "focus": "D2C British food export"
+      }
+    ],
+    "competitive_advantages": [
+      "20+ years of US market experience",
+      "Exclusive relationships with premier British brands",
+      "Full-service model (sales + marketing + logistics)",
+      "Dual-coast warehousing infrastructure",
+      "Established relationships across all retail channels",
+      "Family-owned business with long-term partnership focus"
+    ],
+    "market_position": "Specialized B2B distributor with D2C capability, focused on premium heritage British brands"
+  },
+  "market_context": {
+    "industry_trends": [
+      "Growing US consumer interest in British food products",
+      "UK brands perceived as traditional (30%), healthy (12%), high-quality (11%)",
+      "UK snacks generate most US consumer interest (45%)",
+      "Demand for British brands rising in US market"
+    ],
+    "market_size_indicators": {
+      "us_food_market": "Growing specialty food segment",
+      "british_food_perception": "UK ranked 3rd (behind Japan and Italy) for perceived food quality"
+    },
+    "challenges": [
+      "Highly competitive specialty food distribution market",
+      "Brand portfolio changes (Fever-Tree departure)",
+      "E-commerce competition from multiple British food online stores"
+    ]
+  },
+  "signals": [
+    {
+      "type": "partnership_change",
+      "detail": "Fever-Tree ended partnership with Brands of Britain, entered strategic deal with Molson Coors for US distribution",
+      "date_approximate": "January 2025",
+      "relevance": "Loss of significant brand from portfolio, may indicate need for new brand partnerships",
+      "impact": "Negative - lost major beverage brand"
+    },
+    {
+      "type": "trade_show",
+      "detail": "Exhibited at Specialty Food Association Summer Fancy Food Show, sampling Lemon Curd Tartlets at Booth #5646",
+      "date_approximate": "June 2024",
+      "relevance": "Active trade show presence indicates continued B2B sales efforts",
+      "impact": "Positive - active market presence"
+    },
+    {
+      "type": "website_migration",
+      "detail": "E-commerce moved from brandsofbritain.com to britishbrands.com",
+      "date_approximate": "Recent",
+      "relevance": "Site restructuring may indicate digital strategy changes",
+      "impact": "Neutral - operational change"
+    },
+    {
+      "type": "funding",
+      "detail": "No venture funding activity detected on Crunchbase",
+      "date_approximate": "Current",
+      "relevance": "Bootstrapped/family-owned business model, not seeking external capital",
+      "impact": "Neutral - stable ownership structure"
+    },
+    {
+      "type": "activity_level",
+      "detail": "ZoomInfo indicates very low activity compared to other retail sector companies",
+      "date_approximate": "2024-2025",
+      "relevance": "May indicate mature, stable business or declining growth",
+      "impact": "Neutral to slightly concerning"
+    }
+  ],
+  "social_proof": {
+    "reviews": {
+      "google_rating": 4.5,
+      "google_review_count": 4,
+      "birdeye_rating": 4.5,
+      "sentiment_summary": "Mixed reviews - positive feedback on product quality and shipping, negative feedback on expectation mismatch (not a retail store) and pricing concerns"
+    },
+    "positive_feedback": [
+      "Large variety of quality teas",
+      "Great service and timely shipping",
+      "Authentic products from UK (Taylors Tea from Harrogate)",
+      "Fresh products, quick delivery"
+    ],
+    "negative_feedback": [
+      "Not a physical retail store (office location only)",
+      "Perceived as overpriced shipping and products",
+      "Limited brand selection compared to expectations"
+    ],
+    "press_mentions": [
+      "Supply Chain Magazine coverage of Burton's Biscuit partnership",
+      "Listed on Yorkshire Tea official distributor page"
+    ],
+    "certifications_affiliations": [
+      "Specialty Food Association member (trade show exhibitor)"
+    ]
+  },
+  "redesign_implications": {
+    "design_direction": "Premium, professional, heritage-focused. Clean and sophisticated to reflect quality British brands. Trust-building elements important for B2B audience.",
+    "messaging_focus": "Emphasize 20+ years experience, exclusive brand relationships, full-service capabilities, and premium quality. Address both B2B (brand owners, retailers) and B2C (e-commerce) audiences.",
+    "key_pages": [
+      "Homepage - Clear value proposition for both B2B partnerships and D2C shopping",
+      "Our Brands - Showcase portfolio with compelling brand stories",
+      "Services - Detail full-service capabilities for potential brand partners",
+      "Work With Us - Streamlined inquiry process for both brands and retailers",
+      "Shop/E-commerce redirect - Clear path to britishbrands.com"
+    ],
+    "ux_considerations": [
+      "Clarify that this is a B2B distribution company with e-commerce arm, not a retail store",
+      "Separate user journeys for brand owners vs retailers vs consumers",
+      "Highlight heritage and authenticity of represented brands",
+      "Mobile optimization important for retail buyer convenience"
+    ],
+    "timing_assessment": "Potentially good timing for redesign - company may be looking to attract new brand partnerships following Fever-Tree departure. Refreshed digital presence could support new business development.",
+    "risk_factors": [
+      "Loss of Fever-Tree may indicate declining portfolio",
+      "Low activity signals from market intelligence",
+      "Existing customer confusion about B2B vs retail nature"
+    ]
+  },
+  "research_metadata": {
+    "research_date": "2026-01-28",
+    "sources_consulted": [
+      "brandsofbritain.com (homepage, about, services, our-brands, work-with-us)",
+      "britishbrands.com (e-commerce)",
+      "LinkedIn company page",
+      "Google reviews via Birdeye",
+      "ZoomInfo company profile",
+      "Crunchbase",
+      "Yorkshire Tea distributor listing",
+      "Supply Chain Magazine",
+      "Food industry news sources"
+    ],
+    "confidence_level": "High for company profile and business model, Medium for recent signals and competitive positioning",
+    "data_gaps": [
+      "Detailed financial information (revenue, growth rate)",
+      "Complete employee count and recent hiring activity",
+      "Social media presence details (accounts not found in search)",
+      "Customer testimonials beyond Google reviews",
+      "Detailed pricing tiers for B2B wholesale"
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "scan_date": "2026-01-28",
+  "prospect": {
+    "name": "Brands of Britain",
+    "url": "https://www.brandsofbritain.com/",
+    "redirect_url": "https://britishbrands.com",
+    "industry": "British Food & Beverage Import/Distribution (B2B)",
+    "business_model": "B2B wholesale distribution and brand representation",
+    "target_audience": "US retailers, restaurants, hotels, specialty shops, e-commerce platforms",
+    "experience_years": 20,
+    "design_scores": {
+      "visual_design": 3.5,
+      "user_experience": 3.0,
+      "mobile_responsiveness": 3.0,
+      "content_quality": 3.5,
+      "brand_presentation": 4.0,
+      "overall": 3.4
+    },
+    "position_vs_industry": "at_or_below",
+    "platform": "Squarespace",
+    "strengths": [
+      "Clean grid-based layout",
+      "Professional photography for hero and brand sections",
+      "Clear B2B positioning and service pillars",
+      "Prominent contact information",
+      "20+ years experience messaging"
+    ],
+    "weaknesses": [
+      "Transitional state with domain redirect confusion",
+      "Limited interactive elements",
+      "Basic template-feeling design",
+      "No visible case studies or testimonials",
+      "Minimal brand storytelling",
+      "No product catalog or portfolio showcase"
+    ],
+    "featured_brands": [
+      "Taylors of Harrogate",
+      "Yorkshire Tea",
+      "Tiptree",
+      "Burton's Biscuit Co",
+      "Citrus House"
+    ]
+  },
+  "competitors": [
+    {
+      "name": "BWI Imports",
+      "url": "https://bwi-imports.com/",
+      "relationship": "direct",
+      "business_model": "B2B wholesale import/distribution",
+      "years_established": 37,
+      "description": "America's leading importer of British iconic food brands since 1987",
+      "distribution_centers": ["New Jersey", "Los Angeles"],
+      "design_scores": {
+        "visual_design": 2.5,
+        "user_experience": 3.0,
+        "mobile_responsiveness": 3.0,
+        "content_quality": 3.5,
+        "brand_presentation": 3.5,
+        "overall": 3.1
+      },
+      "strengths": [
+        "37-year established reputation",
+        "Clear B2B positioning",
+        "Multi-location distribution",
+        "Strong brand partnerships (HP, Robinson's, McVitie's)",
+        "WooCommerce e-commerce functionality"
+      ],
+      "weaknesses": [
+        "Dated visual design",
+        "Heavy script loading impacting performance",
+        "Placeholder text issues showing automation gaps",
+        "Limited social proof",
+        "No case studies or customer testimonials",
+        "Underutilizes market leadership position"
+      ],
+      "key_brands": ["HP Sauce", "Robinson's", "Duerr's Preserves", "Builder's Tea"]
+    },
+    {
+      "name": "LBB Imports LLC",
+      "url": "https://lbbimports.com/",
+      "relationship": "direct",
+      "business_model": "B2B wholesale import/distribution",
+      "years_established": 25,
+      "description": "One of the largest UK food importers, serving national retail chains and food service",
+      "distribution_centers": ["Southern California", "East Coast"],
+      "design_scores": {
+        "visual_design": 2.5,
+        "user_experience": 2.0,
+        "mobile_responsiveness": 2.5,
+        "content_quality": 3.5,
+        "brand_presentation": 2.5,
+        "overall": 2.6
+      },
+      "strengths": [
+        "Comprehensive company history",
+        "Clear national distribution capability",
+        "Professional written content",
+        "PDF catalog availability"
+      ],
+      "weaknesses": [
+        "Non-functional ordering system (under maintenance)",
+        "Broken brand image placeholders",
+        "Dated design lacking modern polish",
+        "No visible brand partnership logos",
+        "Missing B2B portal features",
+        "Significantly underperforming for market position"
+      ],
+      "key_brands": ["Various UK food brands - not prominently featured"]
+    },
+    {
+      "name": "British Food Depot",
+      "url": "https://britishfooddepot.com/",
+      "relationship": "indirect",
+      "business_model": "B2C e-commerce with B2B wholesale",
+      "years_established": 10,
+      "description": "Online importer of British food with subscription box and wholesale accounts",
+      "design_scores": {
+        "visual_design": 3.5,
+        "user_experience": 3.5,
+        "mobile_responsiveness": 3.0,
+        "content_quality": 4.0,
+        "brand_presentation": 4.0,
+        "overall": 3.6
+      },
+      "strengths": [
+        "Strong niche positioning and messaging",
+        "Extensive product catalog (8+ categories)",
+        "Customer reviews integration (35,000+ reviewers)",
+        "Subscription box offering",
+        "Clear value proposition",
+        "Wholesale account option"
+      ],
+      "weaknesses": [
+        "Heavy JavaScript dependencies",
+        "Performance concerns from multiple integrations",
+        "Template-based design",
+        "Mobile optimization unclear"
+      ],
+      "key_brands": ["McVitie's", "Cadbury", "Walkers", "PG Tips"]
+    },
+    {
+      "name": "Jolly Grub",
+      "url": "https://jollygrub.com/",
+      "relationship": "indirect",
+      "business_model": "B2C e-commerce with physical store",
+      "years_established": 35,
+      "description": "One of the largest British food importers with physical store in NH",
+      "design_scores": {
+        "visual_design": 3.0,
+        "user_experience": 3.0,
+        "mobile_responsiveness": 2.5,
+        "content_quality": 3.0,
+        "brand_presentation": 3.0,
+        "overall": 2.9
+      },
+      "strengths": [
+        "35-year business history",
+        "Physical retail presence",
+        "Clear brand recognition focus",
+        "Logical product categories"
+      ],
+      "weaknesses": [
+        "Dated Shopify Debut theme",
+        "Minimal visual hierarchy",
+        "Weak mobile optimization signals",
+        "Limited brand storytelling",
+        "Generic template feel"
+      ],
+      "key_brands": ["PG Tips", "Cadbury", "McVitie's", "Rowntree"]
+    },
+    {
+      "name": "The British Choice",
+      "url": "https://british-choice.com/",
+      "relationship": "indirect",
+      "business_model": "B2C e-commerce (frozen and dry goods)",
+      "description": "Specialty grocery store for imported British food with frozen food specialty",
+      "design_scores": {
+        "visual_design": 3.5,
+        "user_experience": 3.0,
+        "mobile_responsiveness": 3.5,
+        "content_quality": 3.5,
+        "brand_presentation": 3.5,
+        "overall": 3.4
+      },
+      "strengths": [
+        "Extensive product categories (50+)",
+        "Strong occasion-based merchandising",
+        "Responsive design consideration",
+        "Multiple payment options",
+        "Inclusive diet options (GF, Vegan)"
+      ],
+      "weaknesses": [
+        "Heavy third-party script loading",
+        "Potential performance issues",
+        "Deep menu nesting may overwhelm users"
+      ],
+      "key_brands": ["Various British brands - frozen food specialty"]
+    },
+    {
+      "name": "British Delights",
+      "url": "https://britishdelights.com/",
+      "relationship": "indirect",
+      "business_model": "B2B supplier with retail store",
+      "description": "Family-owned importer supplying retailers across USA",
+      "design_scores": {
+        "visual_design": 2.5,
+        "user_experience": 2.5,
+        "mobile_responsiveness": 3.0,
+        "content_quality": 2.5,
+        "brand_presentation": 3.0,
+        "overall": 2.7
+      },
+      "strengths": [
+        "Family-owned positioning",
+        "Physical retail presence (Westford, MA)",
+        "B2B retailer focus",
+        "Popular brand partnerships"
+      ],
+      "weaknesses": [
+        "Dated visual design",
+        "Negative liability messaging prominent",
+        "Minimal product visibility on homepage",
+        "Sparse navigation",
+        "Limited e-commerce merchandising"
+      ],
+      "key_brands": ["Cadbury", "Walkers", "Tiptree", "McVitie's"]
+    }
+  ],
+  "industry_conventions": {
+    "visual_tone": "Professional, heritage-focused, trustworthy",
+    "typography_norm": "Sans-serif primary (Poppins, Barlow, Source Sans Pro), with occasional serif for heritage feel",
+    "color_norm": "Navy blue, red, white (Union Jack inspired); teal/green accents common",
+    "hero_pattern": "Product imagery or brand showcase with clear value proposition",
+    "social_proof_pattern": "Customer review counts, years in business, brand logos",
+    "cta_pattern": "Contact/Shop buttons; newsletter signup; wholesale inquiry",
+    "trust_signals": [
+      "Years of experience prominently displayed",
+      "Brand partner logos",
+      "Customer review counts",
+      "Physical location/contact info",
+      "Distribution network mentions"
+    ],
+    "common_pages": [
+      "Home",
+      "About/History",
+      "Products/Catalog",
+      "Brands",
+      "Contact",
+      "Wholesale/B2B"
+    ],
+    "b2b_specific_patterns": [
+      "Account login/portal",
+      "Wholesale inquiry forms",
+      "Distribution network maps",
+      "Brand partnership highlights",
+      "Service pillars (Sales, Marketing, Operations)"
+    ]
+  },
+  "design_inspiration": [
+    {
+      "element": "Social proof placement",
+      "source_competitor": "British Food Depot",
+      "adaptation_note": "Display customer/partner counts prominently above fold - 35,000+ reviewers messaging builds trust"
+    },
+    {
+      "element": "Product category organization",
+      "source_competitor": "The British Choice",
+      "adaptation_note": "Extensive categorization with occasion-based merchandising (Christmas, Afternoon Tea)"
+    },
+    {
+      "element": "Brand portfolio showcase",
+      "source_competitor": "BWI Imports",
+      "adaptation_note": "Feature partner brand logos prominently with distribution capability messaging"
+    },
+    {
+      "element": "Value proposition clarity",
+      "source_competitor": "British Food Depot",
+      "adaptation_note": "Clear, specific taglines like 'lowest priced British foods' or 'largest selection' differentiate"
+    },
+    {
+      "element": "Heritage storytelling",
+      "source_competitor": "LBB Imports",
+      "adaptation_note": "Comprehensive company history builds B2B credibility - timeline of growth milestones"
+    },
+    {
+      "element": "Multi-location presence",
+      "source_competitor": "BWI Imports",
+      "adaptation_note": "Highlight distribution centers geographically - NJ and LA coverage messaging"
+    }
+  ],
+  "gap_assessment": {
+    "prospect_score": 3.4,
+    "industry_average": 3.05,
+    "direct_competitor_average": 2.85,
+    "b2c_competitor_average": 3.15,
+    "gap_size": 0.35,
+    "achievable_target": 4.5,
+    "improvement_potential": 1.1,
+    "market_opportunity": "Most competitors have dated, template-based websites with significant UX issues. A modern, polished redesign would create clear differentiation in the B2B British food import space."
+  },
+  "competitive_insights": {
+    "market_position": "Brands of Britain operates in a market with consistently underwhelming digital presence. Direct B2B competitors (BWI, LBB) have particularly dated websites despite decades of market leadership.",
+    "differentiation_opportunity": "A modern, premium website design would immediately differentiate Brands of Britain from competitors whose websites score 2.6-3.1",
+    "key_themes": [
+      "Heritage and experience (20-37 years)",
+      "British authenticity",
+      "Distribution capability",
+      "Brand partnerships",
+      "Multi-channel service"
+    ],
+    "unmet_needs": [
+      "Modern, mobile-first responsive design",
+      "Interactive brand portfolio showcase",
+      "Case studies and success stories",
+      "B2B portal functionality",
+      "Video content and brand storytelling"
+    ]
+  },
+  "recommendations": {
+    "design_priorities": [
+      "Modernize visual design to exceed industry average (target 4.5/5)",
+      "Create compelling brand portfolio showcase",
+      "Add case studies/testimonials for social proof",
+      "Implement mobile-first responsive design",
+      "Reduce page load times and script dependencies"
+    ],
+    "content_priorities": [
+      "Develop brand partnership storytelling",
+      "Create service capability pages with detail",
+      "Add client success stories",
+      "Include distribution network visualization",
+      "Build resource/insights section for thought leadership"
+    ],
+    "ux_priorities": [
+      "Streamline navigation for B2B buyers",
+      "Add clear CTAs throughout",
+      "Create dedicated wholesale inquiry flow",
+      "Implement brand exploration interface",
+      "Add search functionality"
+    ]
+  }
+}

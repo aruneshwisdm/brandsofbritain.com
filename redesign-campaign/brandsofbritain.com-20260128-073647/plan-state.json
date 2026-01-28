@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "command": "/redesign-website",
+  "session_id": "brandsofbritain.com-20260128-073647",
+  "status": "completed",
+  "started_at": "2026-01-28T07:36:47Z",
+  "updated_at": "2026-01-28T10:20:00Z",
+  "completed_at": "2026-01-28T10:20:00Z",
+  "current_phase": 7,
+  "total_phases": 8,
+  "context": {
+    "client_url": "https://www.brandsofbritain.com/",
+    "client_domain": "brandsofbritain.com",
+    "platform": "vercel",
+    "aesthetic": "heritage-premium",
+    "contact_name": null,
+    "contact_role": null
+  },
+  "phases": [
+    {"id": 0, "name": "Prospect Research", "status": "completed", "output": "00-prospect-research/"},
+    {"id": 1, "name": "Website Audit", "status": "completed", "output": "01-website-audit/"},
+    {"id": 1.5, "name": "Strategic Hypothesis", "status": "completed", "output": "02-hypothesis/"},
+    {"id": 2, "name": "Redesign Proposal", "status": "completed", "output": "03-redesign-proposal/"},
+    {"id": 3, "name": "Website Build", "status": "completed", "output": "04-website-build/"},
+    {"id": 4, "name": "Smoke Tests", "status": "completed", "output": "05-smoke-tests/"},
+    {"id": 5, "name": "Before/After", "status": "completed", "output": "06-before-after/"},
+    {"id": 6, "name": "Email Campaign", "status": "completed", "output": "07-emails/"}
+  ],
+  "artifacts": {
+    "pages_audited": 12,
+    "overall_score": 62,
+    "target_score": 85,
+    "preview_url": "https://brands-of-britain.vercel.app",
+    "production_url": "https://brands-of-britain.vercel.app"
+  }
+}

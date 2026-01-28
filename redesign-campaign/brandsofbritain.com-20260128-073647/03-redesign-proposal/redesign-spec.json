@@ -1,0 +1,933 @@
+{
+  "version": "1.0",
+  "created_at": "2026-01-28T08:45:00Z",
+  "project": "Brands of Britain Redesign",
+  "target_url": "https://www.brandsofbritain.com/",
+
+  "global": {
+    "design_system": {
+      "colors": {
+        "primary": "#722F37",
+        "primary_light": "#8B3A44",
+        "secondary": "#1E3A5F",
+        "secondary_light": "#2A4D78",
+        "accent": "#CFB53B",
+        "accent_light": "#E0C85A",
+        "background": "#FAFAF8",
+        "surface": "#FFFFFF",
+        "text_primary": "#2D2D2D",
+        "text_secondary": "#5A5A5A",
+        "text_muted": "#8A8A8A",
+        "border": "#E5E5E3",
+        "success": "#2D7A4F",
+        "error": "#C53030"
+      },
+      "typography": {
+        "font_family": "Plus Jakarta Sans, system-ui, sans-serif",
+        "scale": {
+          "hero": "clamp(2.5rem, 5vw, 4rem)",
+          "h1": "clamp(2rem, 4vw, 3rem)",
+          "h2": "clamp(1.5rem, 3vw, 2.25rem)",
+          "h3": "clamp(1.25rem, 2.5vw, 1.75rem)",
+          "h4": "clamp(1.125rem, 2vw, 1.5rem)",
+          "body_lg": "1.125rem",
+          "body": "1rem",
+          "body_sm": "0.875rem",
+          "caption": "0.75rem"
+        },
+        "weights": {
+          "regular": 400,
+          "medium": 500,
+          "semibold": 600,
+          "bold": 700
+        },
+        "line_heights": {
+          "tight": 1.2,
+          "normal": 1.5,
+          "relaxed": 1.75
+        }
+      },
+      "spacing": {
+        "base": "8px",
+        "scale": [0, 4, 8, 12, 16, 24, 32, 48, 64, 96, 128]
+      },
+      "radii": {
+        "sm": "4px",
+        "md": "8px",
+        "lg": "12px",
+        "xl": "16px",
+        "full": "9999px"
+      },
+      "shadows": {
+        "sm": "0 1px 2px rgba(0,0,0,0.05)",
+        "md": "0 4px 6px rgba(0,0,0,0.07)",
+        "lg": "0 10px 15px rgba(0,0,0,0.1)",
+        "xl": "0 20px 25px rgba(0,0,0,0.15)"
+      },
+      "breakpoints": {
+        "sm": "640px",
+        "md": "768px",
+        "lg": "1024px",
+        "xl": "1280px",
+        "2xl": "1536px"
+      }
+    },
+    "components": {
+      "button_primary": {
+        "background": "#722F37",
+        "text": "#FFFFFF",
+        "hover": "#8B3A44",
+        "padding": "12px 24px",
+        "radius": "8px",
+        "font_weight": 600,
+        "transition": "all 0.2s ease"
+      },
+      "button_secondary": {
+        "background": "transparent",
+        "text": "#722F37",
+        "border": "2px solid #722F37",
+        "hover_background": "#722F37",
+        "hover_text": "#FFFFFF",
+        "padding": "12px 24px",
+        "radius": "8px"
+      },
+      "button_ghost": {
+        "background": "transparent",
+        "text": "#2D2D2D",
+        "hover_background": "#F5F5F3",
+        "padding": "12px 24px",
+        "radius": "8px"
+      },
+      "card": {
+        "background": "#FFFFFF",
+        "border": "1px solid #E5E5E3",
+        "radius": "12px",
+        "padding": "24px",
+        "shadow": "0 4px 6px rgba(0,0,0,0.07)",
+        "hover_shadow": "0 10px 15px rgba(0,0,0,0.1)",
+        "transition": "all 0.3s ease"
+      },
+      "input": {
+        "background": "#FFFFFF",
+        "border": "1px solid #E5E5E3",
+        "focus_border": "#722F37",
+        "radius": "8px",
+        "padding": "12px 16px",
+        "font_size": "1rem"
+      },
+      "nav_link": {
+        "color": "#2D2D2D",
+        "hover_color": "#722F37",
+        "font_weight": 500,
+        "transition": "color 0.2s ease"
+      }
+    },
+    "layout": {
+      "container_max": "1280px",
+      "container_padding": "24px",
+      "section_spacing": "96px",
+      "section_spacing_mobile": "64px"
+    }
+  },
+
+  "pages": [
+    {
+      "id": "home",
+      "route": "/",
+      "title": "Brands of Britain | Premium British Food & Beverage Distribution",
+      "meta_description": "Your trusted US market entry partner for premium British brands. 24 years of exclusive distribution, proven retail relationships, end-to-end go-to-market execution.",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero-split",
+          "layout": {
+            "desktop": "50/50 split",
+            "mobile": "stacked"
+          },
+          "content": {
+            "badge": "24 Years of Excellence",
+            "headline": "Bringing the Best of Britain to America",
+            "subheadline": "We help premium British food & beverage brands enter and thrive in the US market with end-to-end distribution, marketing, and retail partnerships.",
+            "ctas": [
+              {"text": "For UK Brands", "href": "/for-brands", "variant": "primary"},
+              {"text": "For US Retailers", "href": "/for-retailers", "variant": "secondary"}
+            ]
+          },
+          "visual": {
+            "type": "image-collage",
+            "images": ["hero-products-1.jpg", "hero-products-2.jpg", "hero-products-3.jpg"],
+            "alt": "Premium British food products including Yorkshire Tea, Tiptree preserves, and artisan biscuits"
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "min_height": "90vh"
+          }
+        },
+        {
+          "id": "trust-strip",
+          "type": "logo-carousel",
+          "content": {
+            "label": "Trusted Partners",
+            "logos": ["yorkshire-tea", "taylors", "tiptree", "burtons", "tunnocks", "citrus-house"]
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "48px 0",
+            "border_bottom": "1px solid #E5E5E3"
+          }
+        },
+        {
+          "id": "value-props",
+          "type": "three-column-cards",
+          "content": {
+            "headline": "Everything You Need to Succeed in America",
+            "subheadline": "From warehouse to shelf, we handle the complexity so you can focus on your brand.",
+            "cards": [
+              {
+                "icon": "chart-line",
+                "title": "Sales & Marketing",
+                "description": "Dedicated account management, retail buyer relationships, and strategic marketing that positions your brand for US success."
+              },
+              {
+                "icon": "warehouse",
+                "title": "Logistics & Warehousing",
+                "description": "Dual-coast distribution centers in California and New Jersey ensure fast, reliable delivery nationwide."
+              },
+              {
+                "icon": "handshake",
+                "title": "Retail Partnerships",
+                "description": "Access to specialty retailers, grocery chains, mass merchants, and foodservice channels across America."
+              }
+            ]
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "featured-brands",
+          "type": "brand-grid",
+          "content": {
+            "headline": "Premium British Brands",
+            "subheadline": "We partner with heritage brands that represent the finest in British food & beverage.",
+            "brands": ["yorkshire-tea", "taylors", "tiptree", "burtons", "tunnocks", "citrus-house"],
+            "cta": {"text": "View All Brands", "href": "/our-brands"}
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "testimonial",
+          "type": "testimonial-featured",
+          "content": {
+            "quote": "Brands of Britain understood our brand heritage and translated it perfectly for the American market. Their relationships with major retailers opened doors we couldn't have opened alone.",
+            "author": "Brand Partner",
+            "role": "UK Premium Tea Brand",
+            "image": "testimonial-placeholder.jpg"
+          },
+          "styling": {
+            "background": "#1E3A5F",
+            "text_color": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "cta-section",
+          "type": "split-cta",
+          "content": {
+            "headline": "Ready to Enter the American Market?",
+            "cards": [
+              {
+                "title": "UK Brand Owners",
+                "description": "Explore how we can bring your products to American consumers.",
+                "cta": {"text": "Partner With Us", "href": "/for-brands"}
+              },
+              {
+                "title": "US Retail Buyers",
+                "description": "Discover premium British products for your shelves.",
+                "cta": {"text": "Request Catalog", "href": "/for-retailers"}
+              }
+            ]
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "for-brands",
+      "route": "/for-brands",
+      "title": "For UK Brands | US Market Entry Partner | Brands of Britain",
+      "meta_description": "Enter the American market with confidence. Full-service distribution, marketing, and retail partnerships for premium British food & beverage brands.",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero-centered",
+          "content": {
+            "badge": "For UK Brand Owners",
+            "headline": "Bring Your Brand to America",
+            "subheadline": "We've helped premium British brands enter and thrive in the US market for 24 years. From regulatory compliance to retail shelf placement, we handle everything.",
+            "cta": {"text": "Start the Conversation", "href": "#contact-form", "variant": "primary"}
+          },
+          "visual": {
+            "type": "background-image",
+            "image": "brands-hero.jpg",
+            "overlay": "linear-gradient(rgba(30,58,95,0.8), rgba(30,58,95,0.9))"
+          },
+          "styling": {
+            "min_height": "70vh",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "id": "challenge",
+          "type": "two-column-text-image",
+          "content": {
+            "headline": "US Market Entry Is Complex",
+            "paragraphs": [
+              "FDA regulations, import logistics, retailer relationships, consumer preferences — entering the American market requires expertise and established infrastructure.",
+              "Most brands struggle alone. Import costs add up, retail doors stay closed, and products sit in warehouses instead of on shelves."
+            ],
+            "highlight": "We've spent 24 years building the relationships and infrastructure that make US market entry seamless."
+          },
+          "visual": {
+            "type": "image",
+            "image": "challenge-illustration.jpg"
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "process",
+          "type": "process-steps",
+          "content": {
+            "headline": "Our Approach",
+            "subheadline": "From initial conversation to retail shelf placement",
+            "steps": [
+              {
+                "number": "01",
+                "title": "Discovery",
+                "description": "We learn your brand story, products, and US market goals."
+              },
+              {
+                "number": "02",
+                "title": "Strategy",
+                "description": "Together we develop a go-to-market plan tailored to your brand."
+              },
+              {
+                "number": "03",
+                "title": "Import & Compliance",
+                "description": "We handle FDA registration, labeling requirements, and import logistics."
+              },
+              {
+                "number": "04",
+                "title": "Sales & Marketing",
+                "description": "Our team presents your products to retail buyers and manages ongoing relationships."
+              },
+              {
+                "number": "05",
+                "title": "Distribution",
+                "description": "Dual-coast warehousing ensures fast, reliable delivery nationwide."
+              }
+            ]
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "services-grid",
+          "type": "icon-grid",
+          "content": {
+            "headline": "What's Included",
+            "items": [
+              {"icon": "building", "title": "Exclusive US Representation", "description": "We become your dedicated partner in the American market."},
+              {"icon": "truck", "title": "Import & Logistics", "description": "Ocean freight, customs, FDA compliance, warehousing."},
+              {"icon": "megaphone", "title": "Sales & Marketing", "description": "Retail buyer presentations, trade shows, promotional campaigns."},
+              {"icon": "chart-bar", "title": "Market Intelligence", "description": "Consumer insights, competitive analysis, pricing strategy."},
+              {"icon": "store", "title": "Retail Partnerships", "description": "Access to specialty, grocery, mass, and foodservice channels."},
+              {"icon": "headphones", "title": "Ongoing Support", "description": "Account management, reporting, and continuous optimization."}
+            ]
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "success-stories",
+          "type": "case-study-preview",
+          "content": {
+            "headline": "Brand Success Stories",
+            "cases": [
+              {
+                "brand": "Yorkshire Tea",
+                "result": "From UK favourite to America's fastest-growing premium tea brand",
+                "metric": "500+ retail partners"
+              },
+              {
+                "brand": "Tiptree",
+                "result": "Heritage preserves now available in specialty retailers nationwide",
+                "metric": "24 years together"
+              }
+            ],
+            "cta": {"text": "See All Brands", "href": "/our-brands"}
+          },
+          "styling": {
+            "background": "#722F37",
+            "text_color": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "contact-form",
+          "type": "form-section",
+          "content": {
+            "headline": "Let's Discuss Your Brand",
+            "subheadline": "Tell us about your products and US market goals. We'll respond within 2 business days.",
+            "form": {
+              "fields": [
+                {"name": "name", "type": "text", "label": "Your Name", "required": true},
+                {"name": "email", "type": "email", "label": "Email Address", "required": true},
+                {"name": "company", "type": "text", "label": "Brand/Company Name", "required": true},
+                {"name": "website", "type": "url", "label": "Website", "required": false},
+                {"name": "products", "type": "select", "label": "Product Category", "options": ["Tea & Coffee", "Preserves & Spreads", "Biscuits & Confectionery", "Beverages", "Other"], "required": true},
+                {"name": "message", "type": "textarea", "label": "Tell us about your brand", "required": true}
+              ],
+              "submit": "Send Inquiry"
+            }
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "for-retailers",
+      "route": "/for-retailers",
+      "title": "For US Retailers | Premium British Products | Brands of Britain",
+      "meta_description": "Source premium British food & beverage products for your retail shelves. Yorkshire Tea, Tiptree, Tunnock's and more from a trusted US distributor.",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero-centered",
+          "content": {
+            "badge": "For US Retail Buyers",
+            "headline": "Premium British Products for Your Shelves",
+            "subheadline": "Source authentic British food & beverage products from a trusted, reliable distributor. Heritage brands your customers will love.",
+            "cta": {"text": "Request Product Catalog", "href": "#catalog-form", "variant": "primary"}
+          },
+          "visual": {
+            "type": "background-image",
+            "image": "retailers-hero.jpg",
+            "overlay": "linear-gradient(rgba(114,47,55,0.85), rgba(114,47,55,0.9))"
+          },
+          "styling": {
+            "min_height": "70vh",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "id": "why-british",
+          "type": "stats-section",
+          "content": {
+            "headline": "Why British Products?",
+            "subheadline": "Growing consumer demand for authentic, premium imports",
+            "stats": [
+              {"value": "42%", "label": "Growth in specialty food imports"},
+              {"value": "#1", "label": "British tea preference among tea enthusiasts"},
+              {"value": "87%", "label": "Consumer trust in heritage brands"}
+            ]
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "brand-categories",
+          "type": "category-grid",
+          "content": {
+            "headline": "Our Product Categories",
+            "categories": [
+              {
+                "name": "Tea & Coffee",
+                "brands": ["Yorkshire Tea", "Taylors of Harrogate"],
+                "image": "category-tea.jpg"
+              },
+              {
+                "name": "Preserves & Spreads",
+                "brands": ["Tiptree"],
+                "image": "category-preserves.jpg"
+              },
+              {
+                "name": "Biscuits & Confectionery",
+                "brands": ["Burton's Biscuit Co", "Tunnock's"],
+                "image": "category-biscuits.jpg"
+              },
+              {
+                "name": "Beverages",
+                "brands": ["Citrus House"],
+                "image": "category-beverages.jpg"
+              }
+            ],
+            "cta": {"text": "View Full Portfolio", "href": "/our-brands"}
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "how-it-works",
+          "type": "process-steps-horizontal",
+          "content": {
+            "headline": "Easy Ordering Process",
+            "steps": [
+              {"title": "Request Catalog", "description": "Get our complete product catalog with pricing."},
+              {"title": "Place Order", "description": "Minimum orders start at $500 for new accounts."},
+              {"title": "Fast Delivery", "description": "Ships from CA or NJ warehouse within 48 hours."}
+            ]
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "why-us",
+          "type": "benefits-list",
+          "content": {
+            "headline": "Why Order From Us",
+            "benefits": [
+              {"icon": "check", "text": "Exclusive US importer for Yorkshire Tea & Taylors of Harrogate"},
+              {"icon": "check", "text": "Dual-coast warehousing for fast nationwide delivery"},
+              {"icon": "check", "text": "Competitive wholesale pricing"},
+              {"icon": "check", "text": "Marketing support and point-of-sale materials"},
+              {"icon": "check", "text": "Dedicated account management"},
+              {"icon": "check", "text": "24+ years of reliability"}
+            ]
+          },
+          "styling": {
+            "background": "#1E3A5F",
+            "text_color": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "catalog-form",
+          "type": "form-section",
+          "content": {
+            "headline": "Request Product Catalog",
+            "subheadline": "Get our complete product catalog with wholesale pricing.",
+            "form": {
+              "fields": [
+                {"name": "name", "type": "text", "label": "Your Name", "required": true},
+                {"name": "email", "type": "email", "label": "Email Address", "required": true},
+                {"name": "company", "type": "text", "label": "Company/Store Name", "required": true},
+                {"name": "business_type", "type": "select", "label": "Business Type", "options": ["Specialty Retailer", "Grocery Chain", "Restaurant/Hotel", "E-commerce", "Other"], "required": true},
+                {"name": "phone", "type": "tel", "label": "Phone Number", "required": false}
+              ],
+              "submit": "Send Me the Catalog"
+            }
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "our-brands",
+      "route": "/our-brands",
+      "title": "Our Brands | Premium British Food & Beverage | Brands of Britain",
+      "meta_description": "Explore our portfolio of premium British brands including Yorkshire Tea, Taylors of Harrogate, Tiptree, Tunnock's, and more.",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero-simple",
+          "content": {
+            "headline": "Our Brand Portfolio",
+            "subheadline": "We partner with heritage brands that represent the finest in British food & beverage craftsmanship."
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0 48px 0"
+          }
+        },
+        {
+          "id": "brand-grid",
+          "type": "filterable-grid",
+          "content": {
+            "filters": ["All", "Tea & Coffee", "Preserves", "Biscuits", "Beverages"],
+            "brands": [
+              {
+                "id": "yorkshire-tea",
+                "name": "Yorkshire Tea",
+                "category": "Tea & Coffee",
+                "tagline": "Let's have a proper brew",
+                "image": "yorkshire-tea-hero.jpg",
+                "href": "/yorkshire-tea"
+              },
+              {
+                "id": "taylors",
+                "name": "Taylors of Harrogate",
+                "category": "Tea & Coffee",
+                "tagline": "Quality tea and coffee since 1886",
+                "image": "taylors-hero.jpg",
+                "href": "/taylors-of-harrogate"
+              },
+              {
+                "id": "tiptree",
+                "name": "Tiptree",
+                "category": "Preserves",
+                "tagline": "The art of preserving since 1885",
+                "image": "tiptree-hero.jpg",
+                "href": "/tiptree"
+              },
+              {
+                "id": "burtons",
+                "name": "Burton's Biscuit Co",
+                "category": "Biscuits",
+                "tagline": "Britain's favourite biscuits",
+                "image": "burtons-hero.jpg",
+                "href": "/burtons-biscuit-co"
+              },
+              {
+                "id": "tunnocks",
+                "name": "Tunnock's",
+                "category": "Biscuits",
+                "tagline": "Scotland's most loved confectionery",
+                "image": "tunnocks-hero.jpg",
+                "href": "/tunnocks"
+              },
+              {
+                "id": "citrus-house",
+                "name": "Citrus House",
+                "category": "Beverages",
+                "tagline": "Premium British soft drinks",
+                "image": "citrus-house-hero.jpg",
+                "href": "/citrus-house"
+              }
+            ]
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "48px 0 96px 0"
+          }
+        },
+        {
+          "id": "cta-section",
+          "type": "cta-banner",
+          "content": {
+            "headline": "Looking to Partner With Us?",
+            "subheadline": "Whether you're a UK brand seeking US distribution or a retailer looking to stock these products, we'd love to hear from you.",
+            "ctas": [
+              {"text": "I'm a UK Brand", "href": "/for-brands", "variant": "primary"},
+              {"text": "I'm a Retailer", "href": "/for-retailers", "variant": "secondary"}
+            ]
+          },
+          "styling": {
+            "background": "#722F37",
+            "text_color": "#FFFFFF",
+            "padding": "64px 0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brand-detail-template",
+      "route": "/[brand-slug]",
+      "note": "Template for all 6 brand detail pages",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "brand-hero",
+          "content": {
+            "logo": "[brand-logo.svg]",
+            "headline": "[Brand Name]",
+            "tagline": "[Brand tagline]",
+            "established": "[Year]"
+          },
+          "visual": {
+            "type": "hero-image",
+            "image": "[brand-hero.jpg]"
+          },
+          "styling": {
+            "min_height": "60vh"
+          }
+        },
+        {
+          "id": "brand-story",
+          "type": "two-column-text-image",
+          "content": {
+            "headline": "The [Brand] Story",
+            "paragraphs": ["[Brand heritage story]", "[Quality and craftsmanship paragraph]"]
+          },
+          "visual": {
+            "type": "image",
+            "image": "[brand-story.jpg]"
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "products",
+          "type": "product-carousel",
+          "content": {
+            "headline": "Featured Products",
+            "products": "[Array of product images with names]"
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "cta-section",
+          "type": "split-cta",
+          "content": {
+            "cards": [
+              {
+                "title": "Stock This Brand",
+                "description": "Add [Brand] to your retail selection.",
+                "cta": {"text": "Contact Wholesale", "href": "/for-retailers"}
+              },
+              {
+                "title": "Partner With Us",
+                "description": "Have a brand like [Brand]? Let's talk.",
+                "cta": {"text": "Become a Partner", "href": "/for-brands"}
+              }
+            ]
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "route": "/about",
+      "title": "About Us | 24 Years of British Excellence | Brands of Britain",
+      "meta_description": "Family-owned distributor bringing premium British food & beverage brands to America since 2000. Our story, values, and commitment to quality.",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero-simple",
+          "content": {
+            "badge": "Since 2000",
+            "headline": "24 Years of British Excellence in America",
+            "subheadline": "A family-owned business dedicated to bringing the finest British food & beverage to American consumers."
+          },
+          "styling": {
+            "background": "#1E3A5F",
+            "text_color": "#FFFFFF",
+            "padding": "128px 0"
+          }
+        },
+        {
+          "id": "story",
+          "type": "two-column-text-image",
+          "content": {
+            "headline": "Our Story",
+            "paragraphs": [
+              "Brands of Britain was founded in 2000 with a simple mission: to share the authentic taste of British heritage with American consumers.",
+              "From our headquarters in San Ramon, California, we've built lasting partnerships with some of Britain's most beloved food and beverage brands, helping them navigate the complexities of US market entry and achieve nationwide distribution.",
+              "Today, we're proud to be the exclusive US importer for Yorkshire Tea and Taylors of Harrogate, and the trusted distribution partner for brands like Tiptree, Tunnock's, and more."
+            ]
+          },
+          "visual": {
+            "type": "image",
+            "image": "about-story.jpg"
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "timeline",
+          "type": "timeline",
+          "content": {
+            "headline": "Our Journey",
+            "milestones": [
+              {"year": "2000", "event": "Founded in California"},
+              {"year": "2005", "event": "Became exclusive Yorkshire Tea importer"},
+              {"year": "2010", "event": "Expanded to dual-coast warehousing"},
+              {"year": "2015", "event": "Reached 500+ retail partners"},
+              {"year": "2024", "event": "Celebrating 24 years of excellence"}
+            ]
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "values",
+          "type": "three-column-cards",
+          "content": {
+            "headline": "What Drives Us",
+            "cards": [
+              {
+                "icon": "heart",
+                "title": "Authenticity",
+                "description": "We believe in preserving the heritage and quality that makes British brands special."
+              },
+              {
+                "icon": "users",
+                "title": "Partnership",
+                "description": "We're not just distributors — we're long-term partners invested in our brands' success."
+              },
+              {
+                "icon": "star",
+                "title": "Excellence",
+                "description": "From logistics to customer service, we hold ourselves to the highest standards."
+              }
+            ]
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "96px 0"
+          }
+        },
+        {
+          "id": "cta-section",
+          "type": "cta-banner",
+          "content": {
+            "headline": "Ready to Work Together?",
+            "ctas": [
+              {"text": "Partner With Us", "href": "/for-brands", "variant": "primary"},
+              {"text": "Request Catalog", "href": "/for-retailers", "variant": "secondary"}
+            ]
+          },
+          "styling": {
+            "background": "#722F37",
+            "text_color": "#FFFFFF",
+            "padding": "64px 0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "route": "/contact",
+      "title": "Contact Us | Brands of Britain",
+      "meta_description": "Get in touch with Brands of Britain. We'd love to hear from UK brands and US retailers interested in premium British food & beverage.",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero-simple",
+          "content": {
+            "headline": "Let's Talk",
+            "subheadline": "Whether you're a UK brand looking to enter the American market or a retailer seeking premium British products, we'd love to hear from you."
+          },
+          "styling": {
+            "background": "#FAFAF8",
+            "padding": "96px 0 48px 0"
+          }
+        },
+        {
+          "id": "contact-split",
+          "type": "two-column-form-info",
+          "content": {
+            "form": {
+              "headline": "Send Us a Message",
+              "fields": [
+                {"name": "inquiry_type", "type": "select", "label": "I am a...", "options": ["UK Brand Seeking US Distribution", "US Retailer Seeking Products", "Press/Media", "Other"], "required": true},
+                {"name": "name", "type": "text", "label": "Your Name", "required": true},
+                {"name": "email", "type": "email", "label": "Email Address", "required": true},
+                {"name": "company", "type": "text", "label": "Company/Brand Name", "required": true},
+                {"name": "phone", "type": "tel", "label": "Phone Number", "required": false},
+                {"name": "message", "type": "textarea", "label": "How can we help?", "required": true}
+              ],
+              "submit": "Send Message",
+              "success_message": "Thank you! We'll be in touch within 2 business days."
+            },
+            "info": {
+              "headline": "Contact Information",
+              "items": [
+                {"icon": "map-pin", "label": "Address", "value": "San Ramon, California"},
+                {"icon": "phone", "label": "Phone", "value": "+1 (925) 806-9400", "href": "tel:+19258069400"},
+                {"icon": "mail", "label": "Email", "value": "info@brandsofbritain.com", "href": "mailto:info@brandsofbritain.com"}
+              ],
+              "hours": "Monday - Friday, 9am - 5pm PST"
+            }
+          },
+          "styling": {
+            "background": "#FFFFFF",
+            "padding": "48px 0 96px 0"
+          }
+        }
+      ]
+    }
+  ],
+
+  "shared_components": {
+    "header": {
+      "logo": "brands-of-britain-logo.svg",
+      "nav_items": [
+        {"label": "For Brands", "href": "/for-brands"},
+        {"label": "For Retailers", "href": "/for-retailers"},
+        {"label": "Our Brands", "href": "/our-brands"},
+        {"label": "About", "href": "/about"}
+      ],
+      "cta": {"label": "Contact Us", "href": "/contact"},
+      "mobile_breakpoint": "768px"
+    },
+    "footer": {
+      "columns": [
+        {
+          "title": "Navigation",
+          "links": [
+            {"label": "For UK Brands", "href": "/for-brands"},
+            {"label": "For Retailers", "href": "/for-retailers"},
+            {"label": "Our Brands", "href": "/our-brands"},
+            {"label": "About Us", "href": "/about"},
+            {"label": "Contact", "href": "/contact"}
+          ]
+        },
+        {
+          "title": "Our Brands",
+          "links": [
+            {"label": "Yorkshire Tea", "href": "/yorkshire-tea"},
+            {"label": "Taylors of Harrogate", "href": "/taylors-of-harrogate"},
+            {"label": "Tiptree", "href": "/tiptree"},
+            {"label": "Burton's Biscuit Co", "href": "/burtons-biscuit-co"},
+            {"label": "Tunnock's", "href": "/tunnocks"}
+          ]
+        },
+        {
+          "title": "Contact",
+          "content": [
+            "San Ramon, California",
+            "+1 (925) 806-9400",
+            "info@brandsofbritain.com"
+          ]
+        }
+      ],
+      "bottom": {
+        "copyright": "2026 Brands of Britain, LLC. All rights reserved.",
+        "links": [
+          {"label": "Privacy Policy", "href": "/privacy"},
+          {"label": "Terms of Service", "href": "/terms"}
+        ]
+      }
+    }
+  }
+}

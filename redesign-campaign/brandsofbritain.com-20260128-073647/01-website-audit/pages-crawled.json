@@ -1,0 +1,102 @@
+{
+  "crawl_date": "2026-01-28",
+  "base_url": "https://www.brandsofbritain.com",
+  "platform": "Squarespace",
+  "pages_discovered": 12,
+  "pages": [
+    {
+      "url": "/",
+      "title": "Brands of Britain",
+      "type": "homepage",
+      "screenshots": ["homepage-desktop.png", "homepage-mobile.png", "homepage-tablet.png"]
+    },
+    {
+      "url": "/about",
+      "title": "About | Brands of Britain",
+      "type": "about",
+      "screenshots": ["about-desktop.png"]
+    },
+    {
+      "url": "/services",
+      "title": "Services | Brands of Britain",
+      "type": "services",
+      "screenshots": ["services-desktop.png"]
+    },
+    {
+      "url": "/our-brands",
+      "title": "Our Brands | Brands of Britain",
+      "type": "brands-listing",
+      "screenshots": ["our-brands-desktop.png"]
+    },
+    {
+      "url": "/work-with-us",
+      "title": "Work With Us | Brands of Britain",
+      "type": "contact",
+      "screenshots": ["work-with-us-desktop.png"]
+    },
+    {
+      "url": "/careers",
+      "title": "Careers | Brands of Britain",
+      "type": "careers",
+      "screenshots": ["careers-desktop.png"]
+    },
+    {
+      "url": "/taylors-of-harrogate",
+      "title": "Taylors of Harrogate | Brands of Britain",
+      "type": "brand-detail",
+      "screenshots": ["taylors-of-harrogate-desktop.png"]
+    },
+    {
+      "url": "/yorkshire-tea",
+      "title": "Yorkshire Tea | Brands of Britain",
+      "type": "brand-detail",
+      "screenshots": []
+    },
+    {
+      "url": "/tiptree",
+      "title": "Tiptree | Brands of Britain",
+      "type": "brand-detail",
+      "screenshots": []
+    },
+    {
+      "url": "/burtons-biscuit-co",
+      "title": "Burton's Biscuit Co | Brands of Britain",
+      "type": "brand-detail",
+      "screenshots": []
+    },
+    {
+      "url": "/citrus-house",
+      "title": "Citrus House | Brands of Britain",
+      "type": "brand-detail",
+      "screenshots": []
+    },
+    {
+      "url": "/tunnocks",
+      "title": "Tunnock's | Brands of Britain",
+      "type": "brand-detail",
+      "screenshots": []
+    }
+  ],
+  "navigation_structure": {
+    "header": ["Home", "About", "Services", "Our Brands", "Work With Us"],
+    "footer": ["Our Brands", "Careers", "About", "Services", "Contact", "British Brands (external)"]
+  },
+  "external_links": [
+    {
+      "url": "https://britishbrands.com",
+      "label": "Shop Now / British Brands",
+      "purpose": "E-commerce storefront"
+    },
+    {
+      "url": "https://www.linkedin.com/company/brands-of-britain-llc/jobs/",
+      "label": "View Job Openings",
+      "purpose": "LinkedIn job listings"
+    }
+  ],
+  "notes": [
+    "Site has announcement bar redirecting to britishbrands.com e-commerce",
+    "6 individual brand detail pages discovered",
+    "Google Maps embed in footer",
+    "Squarespace platform detected from console warnings"
+  ]
+}

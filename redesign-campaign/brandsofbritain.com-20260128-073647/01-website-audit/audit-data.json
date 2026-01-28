@@ -1,0 +1,241 @@
+{
+  "audit_date": "2026-01-28",
+  "target_url": "https://www.brandsofbritain.com/",
+  "platform": "Squarespace",
+  "pages_audited": 12,
+  "overall_score": 62,
+  "grade": "D",
+  "status": "significant_improvement_needed",
+  "scores": {
+    "design_quality": {
+      "score": 58,
+      "weight": 0.25,
+      "weighted": 14.5,
+      "subcategories": {
+        "typography": 52,
+        "color_palette": 65,
+        "layout_spacing": 48,
+        "visual_hierarchy": 55,
+        "imagery": 72,
+        "brand_presentation": 60,
+        "modern_patterns": 54
+      }
+    },
+    "ux_flow": {
+      "score": 53,
+      "weight": 0.25,
+      "weighted": 13.25,
+      "subcategories": {
+        "navigation_clarity": 62,
+        "user_journey_mapping": 48,
+        "cta_effectiveness": 45,
+        "information_architecture": 58,
+        "form_ux": 52,
+        "content_scannability": 55
+      }
+    },
+    "performance": {
+      "score": 59,
+      "weight": 0.20,
+      "weighted": 11.8,
+      "subcategories": {
+        "page_load_time": 72,
+        "core_web_vitals": 58,
+        "resource_optimization": 55,
+        "third_party_impact": 45,
+        "mobile_performance": 65
+      }
+    },
+    "accessibility": {
+      "score": 68,
+      "weight": 0.15,
+      "weighted": 10.2,
+      "subcategories": {
+        "color_contrast": 85,
+        "keyboard_navigation": 70,
+        "screen_reader": 60,
+        "focus_indicators": 75,
+        "image_alt_text": 35,
+        "form_accessibility": 72
+      }
+    },
+    "responsive_design": {
+      "score": 72,
+      "weight": 0.15,
+      "weighted": 10.8,
+      "subcategories": {
+        "mobile_layout": 72,
+        "tablet_layout": 68,
+        "desktop_layout": 75,
+        "breakpoint_transitions": 65,
+        "touch_targets": 70,
+        "content_reflow": 85
+      }
+    }
+  },
+  "critical_findings": [
+    {
+      "id": "CRIT-001",
+      "category": "design",
+      "title": "Homepage hero images not loading",
+      "description": "Desktop homepage shows massive empty white space where hero imagery should appear, severely damaging first impression",
+      "severity": "critical",
+      "impact": "First impression, conversion"
+    },
+    {
+      "id": "CRIT-002",
+      "category": "design",
+      "title": "Brand cards showing empty content",
+      "description": "Brand showcase cards appear to have missing images, showing only labels on empty backgrounds",
+      "severity": "critical",
+      "impact": "Core value proposition"
+    },
+    {
+      "id": "CRIT-003",
+      "category": "ux",
+      "title": "No audience-specific navigation",
+      "description": "Both B2B audiences (UK brands and US retailers) share the same generic path with no differentiation",
+      "severity": "critical",
+      "impact": "User journey, conversion"
+    },
+    {
+      "id": "CRIT-004",
+      "category": "ux",
+      "title": "Services page has no CTA",
+      "description": "Users reach a dead end on the Services page with no clear next action",
+      "severity": "critical",
+      "impact": "Conversion funnel"
+    },
+    {
+      "id": "CRIT-005",
+      "category": "accessibility",
+      "title": "All images missing alt text",
+      "description": "ALL 8 images have empty alt attributes, violating WCAG 1.1.1 Non-text Content",
+      "severity": "critical",
+      "impact": "Accessibility compliance"
+    },
+    {
+      "id": "CRIT-006",
+      "category": "performance",
+      "title": "LCP image loads with lazy loading",
+      "description": "Hero image has loading='lazy' and fetchpriority='low', delaying LCP significantly",
+      "severity": "critical",
+      "impact": "Core Web Vitals"
+    }
+  ],
+  "high_findings": [
+    {
+      "id": "HIGH-001",
+      "category": "design",
+      "title": "No visible micro-interactions",
+      "description": "Buttons, cards, and links have no hover states or transitions, feels unfinished",
+      "severity": "high"
+    },
+    {
+      "id": "HIGH-002",
+      "category": "design",
+      "title": "Monochromatic palette lacks brand identity",
+      "description": "Almost entirely black and white with no British heritage colors",
+      "severity": "high"
+    },
+    {
+      "id": "HIGH-003",
+      "category": "design",
+      "title": "Inconsistent section spacing",
+      "description": "Spacing varies dramatically from 40px to 150px with no apparent system",
+      "severity": "high"
+    },
+    {
+      "id": "HIGH-004",
+      "category": "ux",
+      "title": "No case studies or success stories",
+      "description": "B2B buyers cannot evaluate ROI potential without proof points",
+      "severity": "high"
+    },
+    {
+      "id": "HIGH-005",
+      "category": "ux",
+      "title": "Generic CTAs throughout",
+      "description": "'Read More' and 'Learn More' provide no motivation to click",
+      "severity": "high"
+    },
+    {
+      "id": "HIGH-006",
+      "category": "ux",
+      "title": "Contact form lacks inquiry type",
+      "description": "Generic form cannot route inquiries or capture proper qualifying information",
+      "severity": "high"
+    },
+    {
+      "id": "HIGH-007",
+      "category": "performance",
+      "title": "Google Maps loaded synchronously",
+      "description": "5 Google Maps scripts block main thread during initial load",
+      "severity": "high"
+    },
+    {
+      "id": "HIGH-008",
+      "category": "accessibility",
+      "title": "Heading hierarchy issues",
+      "description": "H3 headings used where H4 appropriate, 'Our Brands' uses <p> instead of heading",
+      "severity": "high"
+    },
+    {
+      "id": "HIGH-009",
+      "category": "responsive",
+      "title": "Excessive line lengths at desktop",
+      "description": "Paragraphs reach 121 characters per line, optimal is 45-75",
+      "severity": "high"
+    },
+    {
+      "id": "HIGH-010",
+      "category": "responsive",
+      "title": "Navigation breakpoint issue",
+      "description": "Hamburger menu still showing at 768px tablet when full nav expected",
+      "severity": "high"
+    }
+  ],
+  "pages": [
+    {"url": "/", "title": "Home", "type": "homepage"},
+    {"url": "/about", "title": "About", "type": "about"},
+    {"url": "/services", "title": "Services", "type": "services"},
+    {"url": "/our-brands", "title": "Our Brands", "type": "brands-listing"},
+    {"url": "/work-with-us", "title": "Work With Us", "type": "contact"},
+    {"url": "/careers", "title": "Careers", "type": "careers"},
+    {"url": "/taylors-of-harrogate", "title": "Taylors of Harrogate", "type": "brand-detail"},
+    {"url": "/yorkshire-tea", "title": "Yorkshire Tea", "type": "brand-detail"},
+    {"url": "/tiptree", "title": "Tiptree", "type": "brand-detail"},
+    {"url": "/burtons-biscuit-co", "title": "Burton's Biscuit Co", "type": "brand-detail"},
+    {"url": "/citrus-house", "title": "Citrus House", "type": "brand-detail"},
+    {"url": "/tunnocks", "title": "Tunnock's", "type": "brand-detail"}
+  ],
+  "positive_findings": [
+    "Excellent color contrast (21:1 ratio for primary text)",
+    "Skip to Content link present and functional",
+    "Proper landmark regions (main, nav, header, footer)",
+    "Good product photography where images load",
+    "Responsive layout adapts without horizontal scroll",
+    "Clear B2B positioning with 20+ years experience messaging"
+  ],
+  "tech_stack": {
+    "platform": "Squarespace",
+    "fonts": ["Poppins", "Acumin Pro", "TypeKit", "Google Fonts"],
+    "analytics": ["Google Analytics", "Google Tag Manager"],
+    "maps": "Google Maps",
+    "performance_tools": ["Squarespace Performance", "Statsig"]
+  },
+  "competitive_context": {
+    "industry_average": 3.05,
+    "direct_competitors_average": 2.85,
+    "current_position": 3.4,
+    "target_position": 4.5,
+    "improvement_potential": 1.1
+  },
+  "improvement_targets": {
+    "design_quality": {"current": 58, "target": 85, "improvement": 27},
+    "ux_flow": {"current": 53, "target": 80, "improvement": 27},
+    "performance": {"current": 59, "target": 80, "improvement": 21},
+    "accessibility": {"current": 68, "target": 90, "improvement": 22},
+    "responsive_design": {"current": 72, "target": 90, "improvement": 18}
+  }
+}
